@@ -1,9 +1,11 @@
 给大家分享两款外网app，亲测可用，很好用！ 我就是用这个上外网学习查询资料的
 
-[下载地址1 免费](http://jd.zlruijin.com/share.html?channel=tg-10023) 
+**先复制推荐码 填写推荐可以获得 4天免费**
 
-[下载地址2 免费](http://ld.duoduoshao.com/share.html?channel=kdl16) 
+推荐码：219836874
 
-[下载地址3 免费](http://da.aicaibai.com/share.html?channel=kdl16)
+[下载地址免费](https://d77pip3xfklkn.cloudfront.net/landing/pyramid.html) 
+
+**先复制推荐码 填写推荐可以获得4天免费**
 
 仅供学习交流使用!
