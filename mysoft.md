@@ -2,6 +2,4 @@
 
 免费下载：[免费下载](http://vipviptv.com/share.html?channel=s3)
 
-免费下载：[免费下载](https://sm11.zyns.com/)
-
 仅供学习交流使用!
